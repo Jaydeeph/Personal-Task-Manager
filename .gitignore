@@ -1,0 +1,114 @@
+# .NET Build outputs
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# User-specific files
+*.user
+*.suo
+*.userprefs
+*.usertasks
+
+# Mono auto generated files
+mono_crash.*
+
+# Build results
+[Dd]ebugPublic/
+[Rr]eleases/
+[Rr]elease/
+[Dd]ebug/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+*.nuget.props
+*.nuget.targets
+
+# Dotnet
+project.lock.json
+project.fragment.lock.json
+artifacts/
+**/Properties/launchSettings.json
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Local environment
+.env
+.env.local
+.env.*.local
+*.local.json
+
+# Claude Code local settings
+.claude/
+
+# Publish output
+publish/
+PublishOutput/
+
+# Test results
+TestResults/
+*.trx
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# Code analysis
+StyleCopReport.xml
+
+# Temp files
+*.tmp
+*.temp
+*~
+
+# Office temp files
+~$*
+
+# Crash dumps
+*.stackdump
+crash.txt
